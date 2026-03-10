@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Snake Game 🐍 Advanced</title>
+<link rel="stylesheet" href="snake.css">
+</head>
+<body>
+
+<h1>Snake Game 🐍</h1>
+
+<div class="scoreboard">
+    <span>Score: <span id="score">0</span></span>
+    <span>High Score: <span id="highScore">0</span></span>
+</div>
+
+<div class="game-container">
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+</div>
+
+<button id="restartBtn">Restart Game</button>
+
+<!-- Sounds -->
+<audio id="eatSound" src="eat.mp3" preload="auto"></audio>
+<audio id="gameOverSound" src="gameover.mp3" preload="auto"></audio>
+
+<script src="snake.js"></script>
+</body>
+</html>
